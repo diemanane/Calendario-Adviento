@@ -1,0 +1,5 @@
+Pon aquí las fotos (jpg, png o webp) y enlázalas desde dias.js, por ejemplo:
+    imagen: "fotos/dia4.jpg"
+
+Consejo: comprímelas antes en https://squoosh.app (gratis) para que carguen rápido.
+Con unos 1200 px de ancho y menos de 300 KB cada una va perfecto.
