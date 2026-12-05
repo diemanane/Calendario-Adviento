@@ -28,7 +28,7 @@ const CONFIG = {
 
 /* 🎁 Regalos físicos (unos 25-30 € en total):
    - Día 3  → ingredientes para la cena de pasta (vale)       ~5 €
-   - Día 6  → bolsa de chuches ácidas / llaves de picapica    ~3 €
+   - Día 6  → chocolate con churros al recogerla del trabajo  ~6-8 €
    - Día 8  → vale de sushi (se paga cuando lo canjee)
    - Día 9  → guantes o bufanda                               ~5-8 €
    - Día 13 → vale de Solo en Casa: palomitas + Coca-Cola     ~4 € (cuando lo canjee)
@@ -60,7 +60,7 @@ const DIAS = {
   4: {
     tipo: "foto",
     titulo: "Tu primera vez en Retascón",
-    imagen: "fotos/retascon.jpg",
+    imagen: "fotos/retascon.jpeg",
     texto: "Una de mis fotos favoritas del mundo.\n\nTraerte a mi pueblo y verte ahí, sentí que todo estaba en su sitio, porque estabamos juntos",
   },
   5: {
@@ -79,7 +79,7 @@ const DIAS = {
   6: {
     tipo: "regalo",
     titulo: "Moș Nicolae ha pasado por aquí",
-    texto: "En Rumanía, la noche del 5 al 6 de diciembre Moș Nicolae deja dulces en las botas de los que se han portado bien… y tú te has portado muy bien 🥾✨\n\nAsí que este año tu Moș Nicolae soy yo: hoy, cuando te recoja del trabajo, te espera una bolsa de chuches. ¡Y las eliges tú! 🍬😝",
+    texto: "En Rumanía, la noche del 5 al 6 de diciembre Moș Nicolae deja dulces en las botas de los que se han portado bien… y tú te has portado muy bien 🥾✨\n\nAsí que este año tu Moș Nicolae soy yo. Pero en vez de dulces en la bota… hoy, cuando te recoja del trabajo, te invito a chocolate con churros ☕🍫",
   },
   7: {
     tipo: "carta",
@@ -115,7 +115,7 @@ const DIAS = {
     adivinanza: "Soy un restaurante de Zaragoza con nombre romano,\npero alguien siempre me cambia una letra\ny me convierte en el agujero con agua que rodea un castillo.\n¿Cómo me llama Diego? 🏰",
     solucion: "foso",
     pistaExtra: "No es «El Foro»… es como lo digo yo 😅",
-    texto: "😂 ¡Exacto! El Foso (digo… El Foro).\n\nReto del día: mándame un audio diciendo «Posssss vamos al Foso» y la próxima vez que nos veamos te llevas un premio sorpresa 😘",
+    texto: "😂 ¡Exacto! El Foso (digo… El Foro).\n\nYa sé que nunca lo voy a decir bien… pero tú tampoco vas a dejar nunca de reírte cuando lo digo, y eso me encanta ❤️",
   },
   13: {
     tipo: "quiz",
@@ -130,7 +130,7 @@ const DIAS = {
   14: {
     tipo: "foto",
     titulo: "La sorpresa de Sevilla",
-    imagen: "fotos/sevilla.jpg",
+    imagen: "fotos/sevilla.jpeg",
     texto: "Mi cumpleaños en Sevilla, cuando apareciste por sorpresa.\n\nNo sé si te lo he dicho bien alguna vez: fue uno de los mejores regalos que me han hecho nunca. Cruzarte media España solo para verme sonreír… eso eres tú.",
   },
   15: {
@@ -147,7 +147,7 @@ const DIAS = {
   17: {
     tipo: "foto",
     titulo: "La boda de tu prima",
-    imagen: "fotos/boda.jpg",
+    imagen: "fotos/boda.jpeg",
     texto: "El día que te tocó el ramo 💐\n\nDicen que la que lo coge es la siguiente… Yo solo digo que me parece una tradición muy seria y que hay que respetarla 👀😏\n\nY por si acaso, la próxima vez que nos veamos tendrás otro ramo. Este te lo doy yo 💐😉",
   },
   18: {

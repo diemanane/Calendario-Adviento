@@ -1,0 +1,7 @@
+# Archivos solo para Diego: no se suben a la web
+.claude/
+PENDIENTE.md
+GUIA.md
+tarjeta.html
+IMPRIMIR.pdf
+*.pdf
